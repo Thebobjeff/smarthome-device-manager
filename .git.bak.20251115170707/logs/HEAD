@@ -1,0 +1,2 @@
+0000000000000000000000000000000000000000 404c26c3d8cbea91d1cc1aa221791fd4da85f52d Aaron Smith <arnhsmith@gmail.com> 1763244151 -0500	commit (initial): Initial commit: project scaffold
+404c26c3d8cbea91d1cc1aa221791fd4da85f52d 55c7b6bb0fab78fa6cc9cbf817a3a76305e5deff Aaron Smith <arnhsmith@gmail.com> 1763244310 -0500	commit: Add .gitignore and stop tracking virtualenv + build artifacts
